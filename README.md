@@ -23,7 +23,7 @@ Trend Analysis Page:
 
 ## Dashboard
 
-![Sales Dashboard](FRontPage.jpg)
+[![Sales Dashboard](FRontPage.jpg)](https://github.com/diptipatil02/Nike-Sales-Analysis-Dashboard/blob/main/FrontPage.jpg)
 
 Insights
 💡 This dashboard packs a punch, offering actionable insights for strategic decision-making in the dynamic realm of retail.
