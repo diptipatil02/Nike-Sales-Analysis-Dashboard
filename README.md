@@ -21,9 +21,24 @@ Trend Analysis Page:
 - Profit vs Average Operating Margin by Month
 - Profit vs Sales by Month
 
-## Dashboard
+## 📊 Dashboard Preview
 
-[![Sales Dashboard](FRontPage.jpg)](https://github.com/diptipatil02/Nike-Sales-Analysis-Dashboard/blob/main/FrontPage.jpg)
+### 🏠 Front Page
+
+![Front Page](FrontPage.jpg)
+
+### 📋 Menu
+
+![Menu](Menu.jpg)
+
+### 📈 Sales Overview
+
+![Sales Overview](SalesOverview.jpg)
+
+### 📊 Trend Analysis
+
+![Trend Analysis](TrendAnalysis.jpg)
+
 
 Insights
 💡 This dashboard packs a punch, offering actionable insights for strategic decision-making in the dynamic realm of retail.
